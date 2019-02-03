@@ -8,3 +8,5 @@
 
 _NuGet Package Manager_
 - [NLog](https://nlog-project.org/) v4.5.11
+   - NLog Config
+   - NLog Schema
