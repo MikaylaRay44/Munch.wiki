@@ -1,5 +1,10 @@
-You will need Microsoft Visual Studio 2017 Community Edition minimally to open and modify the VB.NET solution. If you do not already have this IDE download it from the Microsoft store [here](https://visualstudio.microsoft.com/downloads/).
 
-### Dependiencies
+### Environment
+[Microsoft Visual Studio 2017 Community Edition](https://visualstudio.microsoft.com/downloads/)
 
-None at the moment.
+***
+
+### Dependencies
+
+_NuGet Package Manager_
+- [NLog](https://nlog-project.org/) v4.5.11
